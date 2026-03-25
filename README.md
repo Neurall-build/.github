@@ -5,24 +5,30 @@
 <h1 align="center">Neurall</h1>
 
 <p align="center">
-  Open-source multi-agent AI orchestration platform
+  Open Source Without the Drama™
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/license-MIT-blue.svg" alt="License">
-  <img src="https://img.shields.io/badge/python-3.10+-blue.svg" alt="Python">
-  <a href="https://github.com/Neurall-build/hive/discussions">
-    <img src="https://img.shields.io/badge/Community-Chat-blue" alt="Chat">
-  </a>
+  Free developer tools that ship. No setup. No lock-in. No bullshit.
 </p>
+
+<p align="center">
+  🚀 Free Forever &nbsp;|&nbsp; 📱 Works Everywhere &nbsp;|&nbsp; 🔒 Zero Lock-in &nbsp;|&nbsp; 👥 Built in Public
+</p>
+
+<p align="center">
+  ⭐ Star to support &nbsp;|&nbsp; <a href="https://neurall.in">neurall.in</a>
+</p>
+
+---
 
 ## Our Projects
 
-| Project | Description | Stars |
-|---------|-------------|-------|
-| [HIVE](https://github.com/Neurall-build/hive) | Multi-Agent Orchestration Platform | ⭐ |
-| [Docs](https://github.com/Neurall-build/docs) | Documentation | - |
-| [Website](https://github.com/Neurall-build/website) | Official Website | - |
+| Project | Description |
+|---------|-------------|
+| [HIVE](https://github.com/Neurall-build/hive) | Multi-Agent Orchestration Platform |
+| [Docs](https://github.com/Neurall-build/docs) | Documentation |
+| [Website](https://github.com/Neurall-build/website) | Official Website |
 
 ## Vision
 
